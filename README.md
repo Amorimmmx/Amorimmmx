@@ -55,9 +55,9 @@ Minha experiência profissional anterior em logística me aproximou de rotinas o
 
 ---
 
-##  Projetos em destaque
+## Projetos em destaque
 
- [analise-vendas-pandas]([https://github.com/Amorimmmx/olist-ecommerce-analytics](https://github.com/Amorimmmx/analise-vendas-pandas))
+- [analise-vendas-pandas](https://github.com/Amorimmmx/analise-vendas-pandas) — Análise de vendas com Python e pandas: cinco perguntas de negócio respondidas a partir de uma base com 1.668 registros.
 
 
 ###  Power BI — Dashboards
