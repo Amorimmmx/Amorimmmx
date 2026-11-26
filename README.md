@@ -57,6 +57,7 @@ Minha experiência profissional anterior em logística me aproximou de rotinas o
 
 ## Projetos em destaque
 
+- [dashboard-vendas-bicicletas-power-bi](https://github.com/Amorimmmx/dashboard-vendas-bicicletas-power-bi) — Dashboard de vendas de bicicletas (2013–2016) em Power BI, com tratamento no Power Query, tabela Calendário e medidas em DAX.
 - [analise-vendas-pandas](https://github.com/Amorimmmx/analise-vendas-pandas) — Análise de vendas com Python e pandas: cinco perguntas de negócio respondidas a partir de uma base com 1.668 registros.
 
 
